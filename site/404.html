@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="পৃষ্ঠা পাওয়া যায়নি">
+  <title>পৃষ্ঠা পাওয়া যায়নি · দলীলসহ নামাযের মাসায়েল</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body data-current="404.html">
+  <a class="skip-link" href="#reader">মূল লেখায় যান</a>
+  <progress class="reading-progress" id="reading-progress" max="100" value="0" aria-label="পড়ার অগ্রগতি"></progress>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="বইয়ের সূচিপত্র">
+      <div class="sidebar-top">
+        <a class="brand" href="index.html">দলীলসহ নামাযের মাসায়েল</a>
+        <button class="icon-button mobile-close" id="sidebar-close" type="button" aria-label="সূচিপত্র বন্ধ করুন">×</button>
+      </div>
+      <label class="search-label" for="book-search">বইয়ে খুঁজুন</label>
+      <div class="search-wrap">
+        <input id="book-search" type="search" placeholder="শব্দ বা বাক্য লিখুন" autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </div>
+      <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+      <div class="search-results" id="search-results" hidden></div>
+      <nav class="toc" id="table-of-contents" aria-label="সূচিপত্র">
+        <p class="muted">সূচিপত্র লোড হচ্ছে…</p>
+      </nav>
+      <section class="bookmarks" aria-labelledby="bookmarks-title">
+        <h2 id="bookmarks-title">সংরক্ষিত পৃষ্ঠা</h2>
+        <ul id="bookmark-list"><li class="muted">এখনো কোনো বুকমার্ক নেই</li></ul>
+      </section>
+      <div class="sidebar-footer">এই সংস্করণটি বইয়ের DOCX উৎস থেকে তৈরি।</div>
+    </aside>
+    <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+    <main class="main" id="reader">
+      <header class="toolbar">
+        <button class="icon-button sidebar-toggle" id="sidebar-toggle" type="button" aria-expanded="true" aria-controls="sidebar" aria-label="সূচিপত্র দেখান বা লুকান">☰ <span>সূচিপত্র</span></button>
+        <div class="toolbar-controls">
+          <button class="text-button" id="bookmark-toggle" type="button" aria-pressed="false">☆ <span>বুকমার্ক</span></button>
+          <label class="theme-control"><span class="sr-only">পড়ার থিম</span>
+            <select id="theme-select" aria-label="পড়ার থিম">
+              <option value="light">আলো</option>
+              <option value="sepia">সেপিয়া</option>
+              <option value="dark">অন্ধকার</option>
+            </select>
+          </label>
+          <div class="font-controls" aria-label="লেখার আকার">
+            <button class="text-button" id="font-smaller" type="button" aria-label="লেখা ছোট করুন">A−</button>
+            <button class="text-button" id="font-larger" type="button" aria-label="লেখা বড় করুন">A+</button>
+          </div>
+        </div>
+      </header>
+      <article class="reader-content">
+        <section class="not-found"><h1>পৃষ্ঠা পাওয়া যায়নি</h1><a class="primary-button" href="index.html">বইয়ের প্রচ্ছদে ফিরুন</a></section>
+      </article>
+      <footer class="reader-footer">
+        <span>HTML5 · Cloudflare Pages উপযোগী</span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

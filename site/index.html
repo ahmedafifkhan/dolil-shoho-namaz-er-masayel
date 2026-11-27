@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="দলীলসহ নামাযের মাসায়েল — অনলাইন পাঠ সংস্করণ">
+  <title>দলীলসহ নামাযের মাসায়েল · দলীলসহ নামাযের মাসায়েল</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body data-current="index.html">
+  <a class="skip-link" href="#reader">মূল লেখায় যান</a>
+  <progress class="reading-progress" id="reading-progress" max="100" value="0" aria-label="পড়ার অগ্রগতি"></progress>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="বইয়ের সূচিপত্র">
+      <div class="sidebar-top">
+        <a class="brand" href="index.html">দলীলসহ নামাযের মাসায়েল</a>
+        <button class="icon-button mobile-close" id="sidebar-close" type="button" aria-label="সূচিপত্র বন্ধ করুন">×</button>
+      </div>
+      <label class="search-label" for="book-search">বইয়ে খুঁজুন</label>
+      <div class="search-wrap">
+        <input id="book-search" type="search" placeholder="শব্দ বা বাক্য লিখুন" autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </div>
+      <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+      <div class="search-results" id="search-results" hidden></div>
+      <nav class="toc" id="table-of-contents" aria-label="সূচিপত্র">
+        <p class="muted">সূচিপত্র লোড হচ্ছে…</p>
+      </nav>
+      <section class="bookmarks" aria-labelledby="bookmarks-title">
+        <h2 id="bookmarks-title">সংরক্ষিত পৃষ্ঠা</h2>
+        <ul id="bookmark-list"><li class="muted">এখনো কোনো বুকমার্ক নেই</li></ul>
+      </section>
+      <div class="sidebar-footer">এই সংস্করণটি বইয়ের DOCX উৎস থেকে তৈরি।</div>
+    </aside>
+    <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+    <main class="main" id="reader">
+      <header class="toolbar">
+        <button class="icon-button sidebar-toggle" id="sidebar-toggle" type="button" aria-expanded="true" aria-controls="sidebar" aria-label="সূচিপত্র দেখান বা লুকান">☰ <span>সূচিপত্র</span></button>
+        <div class="toolbar-controls">
+          <button class="text-button" id="bookmark-toggle" type="button" aria-pressed="false">☆ <span>বুকমার্ক</span></button>
+          <label class="theme-control"><span class="sr-only">পড়ার থিম</span>
+            <select id="theme-select" aria-label="পড়ার থিম">
+              <option value="light">আলো</option>
+              <option value="sepia">সেপিয়া</option>
+              <option value="dark">অন্ধকার</option>
+            </select>
+          </label>
+          <div class="font-controls" aria-label="লেখার আকার">
+            <button class="text-button" id="font-smaller" type="button" aria-label="লেখা ছোট করুন">A−</button>
+            <button class="text-button" id="font-larger" type="button" aria-label="লেখা বড় করুন">A+</button>
+          </div>
+        </div>
+      </header>
+      <article class="reader-content">
+        <section class="cover-card">
+          <div class="cover-details"><p id="cover-p0" class="book-paragraph arabic-block align-center" dir="rtl" lang="ar"><bdi lang="ar" dir="rtl">بِسْمِ</bdi> <bdi lang="ar" dir="rtl">اللّٰهِ</bdi> <bdi lang="ar" dir="rtl">الرَّحْمٰنِ</bdi> <bdi lang="ar" dir="rtl">الرَّحِيْمِ</bdi></p>
+<p id="cover-p1" class="book-paragraph align-center" dir="auto" lang="bn">❁</p>
+<h1 class="book-title" id="cover-p2">দলীলসহ নামাযের মাসায়েল</h1>
+<p id="cover-p3" class="book-paragraph align-center" dir="auto" lang="bn">বর্ধিত সংস্করণ</p>
+<p id="cover-p4" class="book-paragraph align-center" dir="auto" lang="bn">——— ❁ ———</p>
+<p id="cover-p5" class="book-paragraph align-center" dir="auto" lang="bn"><strong>মাওলানা আব্দুল মতিন</strong></p>
+<p id="cover-p6" class="book-paragraph align-center" dir="auto" lang="bn">সিনিয়র মুহাদ্দিস, জামিয়াতুল উলূমিল ইসলামিয়া ঢাকা</p>
+<p id="cover-p7" class="book-paragraph align-center" dir="auto" lang="bn">ইমাম ও খতীব, বায়তুল আযীয জামে মসজিদ, উলন, রামপুরা, ঢাকা</p>
+<p id="cover-p8" class="book-paragraph align-center" dir="auto" lang="bn"><strong>মাকতাবাতুল আযহার</strong></p>
+<p id="cover-p9" class="book-paragraph align-center" dir="auto" lang="bn">১২৮, আদর্শ নগর, মসজিদুল ইকরাম সংলগ্ন, মধ্যবাড্ডা, ঢাকা-১২১২</p>
+<p id="cover-p10" class="book-paragraph align-center" dir="auto" lang="bn">ফোন: ৯৮৮১৫৩২, মোবা: ০১৯২৪০৭৬৩৬৫</p>
+<p id="cover-p11" class="book-paragraph align-center" dir="auto" lang="bn">❁</p>
+<p id="cover-p12" class="book-paragraph align-center" dir="auto" lang="bn"><strong>দলীল</strong><strong>সহ নামাযের মাসায়েল</strong></p>
+<p id="cover-p13" class="book-paragraph align-center" dir="auto" lang="bn">(বর্ধিত সংস্করণ)</p>
+<p id="cover-p14" class="book-paragraph align-center" dir="auto" lang="bn">——— ❁ ———</p>
+<p id="cover-p15" class="book-paragraph align-center" dir="auto" lang="bn"><strong>মাওলানা আব্দুল মতিন</strong></p>
+<p id="cover-p16" class="book-paragraph align-center" dir="auto" lang="bn">সিনিয়র মুহাদ্দিস, জামিয়াতুল উলূমিল ইসলামিয়া ঢাকা</p>
+<p id="cover-p17" class="book-paragraph align-center" dir="auto" lang="bn">ইমাম ও খতীব, বায়তুল আযীয জামে মসজিদ, উলন, রামপুরা, ঢাকা</p>
+<p id="cover-p18" class="book-paragraph align-center" dir="auto" lang="bn"><strong>মাকতাবাতুল আযহার</strong></p>
+<p id="cover-p19" class="book-paragraph align-center" dir="auto" lang="bn">১২৮, আদর্শ নগর, মসজিদুল ইকরাম সংলগ্ন, মধ্যবাড্ডা, ঢাকা-১২১২</p>
+<p id="cover-p20" class="book-paragraph align-center" dir="auto" lang="bn">ফোন: ৯৮৮১৫৩২, মোবা: ০১৯২৪০৭৬৩৬৫</p>
+<p id="cover-p21" class="book-paragraph" dir="auto" lang="bn"><strong>বই:</strong> দলীলসহ নামাযের মাসায়েল</p>
+<p id="cover-p22" class="book-paragraph" dir="auto" lang="bn"><strong>লেখক:</strong> মাওলানা আব্দুল মতিন</p>
+<p id="cover-p23" class="book-paragraph" dir="auto" lang="bn"><strong>প্রথম প্রকাশ:</strong> এপ্রিল ২০১১</p>
+<p id="cover-p24" class="book-paragraph" dir="auto" lang="bn"><strong>দ্বিতীয় (বর্ধিত) সংস্করণ:</strong> জুন ২০১৫</p>
+<p id="cover-p25" class="book-paragraph" dir="auto" lang="bn"><strong>স্বত্ব:</strong> লেখক</p>
+<p id="cover-p26" class="book-paragraph" dir="auto" lang="bn"><strong>প্রকাশক:</strong> মাওলানা ওবায়দুল্লাহ, মাকতাবাতুল আযহার, মধ্যবাড্ডা, ঢাকা</p>
+<p id="cover-p27" class="book-paragraph" dir="auto" lang="bn"><strong>প্রচ্ছদ:</strong> বশির মিসবাহ</p>
+<p id="cover-p28" class="book-paragraph" dir="auto" lang="bn"><strong>কম্পোজ:</strong> শিব্বীর আহমদ, তাহমীদুল মাওলা</p>
+<p id="cover-p29" class="book-paragraph" dir="auto" lang="bn"><strong>পেইজ সেটিং এবং ফরম্যাটিং:</strong> আহমাদ</p>
+<p id="cover-p30" class="book-paragraph" dir="auto" lang="bn"><strong>মূল্য:</strong> ১৫০ টাকা</p>
+<p id="cover-p31" class="book-paragraph" dir="auto" lang="bn">সর্বস্বত্ব সংরক্ষিত। লেখকের লিখিত অনুমতি ছাড়া এই বইয়ের কোন অংশ কোনোভাবে পুনর্মুদ্রণ, অনুবাদ বা প্রকাশ করা যাবে না।</p></div>
+          <a class="primary-button" href="chapters/01.html">পড়া শুরু করুন <span aria-hidden="true">→</span></a>
+          <a class="resume-link" id="home-resume-link" href="#" hidden>আগের জায়গা থেকে পড়া চালিয়ে যান</a>
+        </section>
+      </article>
+      <footer class="reader-footer">
+        <span>HTML5 · Cloudflare Pages উপযোগী</span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
