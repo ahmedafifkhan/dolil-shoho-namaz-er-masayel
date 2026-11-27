@@ -483,6 +483,17 @@ progress.reading-progress::-moz-progress-bar {
   unicode-bidi: plaintext;
 }
 
+.chapter-header h1[dir="rtl"],
+.chapter-body h2[dir="rtl"],
+.chapter-body h3[dir="rtl"],
+.chapter-body h4[dir="rtl"],
+.chapter-body h5[dir="rtl"],
+.chapter-body h6[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: plaintext;
+}
+
 .chapter-body {
   font-family: "Noto Serif Bengali", "Noto Naskh Arabic", Georgia, serif;
   font-size: var(--reader-size);

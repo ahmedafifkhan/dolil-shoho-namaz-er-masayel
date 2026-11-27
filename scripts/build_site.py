@@ -13,8 +13,9 @@ from typing import Any
 from docx import Document
 
 
-ARABIC_RE = re.compile(r"[\u0600-\u06FF]")
-ARABIC_RUN_RE = re.compile(r"[\u0600-\u06FF]+")
+ARABIC_CHARS = r"\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF"
+ARABIC_RE = re.compile(f"[{ARABIC_CHARS}]")
+ARABIC_RUN_RE = re.compile(f"[{ARABIC_CHARS}]+(?:\\s+[{ARABIC_CHARS}]+)*")
 TOC_STYLES = {"toc 1", "toc 2", "toc 21"}
 
 
@@ -91,7 +92,7 @@ def paragraph_markup(
     elif alignment == 2:
         classes.append("align-right")
 
-    content = rich_text(paragraph)
+    content = rich_text(paragraph, wrap_arabic=direction != "rtl")
     if style_lower in TOC_STYLES:
         lookup_text = re.sub(r"[\s\t]+[\d\u09e6-\u09ef]+\s*$", "", text)
         target = link_targets.get(normalized(text)) or link_targets.get(normalized(lookup_text))
@@ -351,6 +352,12 @@ def main() -> None:
         body_paragraphs = render_paragraphs(section, link_targets)
         previous_file = sections[index - 1]["file"]
         next_file = sections[index + 1]["file"] if index + 1 < len(sections) else ""
+        title_direction = "rtl" if is_arabic_paragraph(section["title"], "") else "auto"
+        title_language = "ar" if title_direction == "rtl" else "bn"
+        title_markup = rich_text_from_string(
+            section["title"],
+            wrap_arabic=title_direction != "rtl",
+        )
         nav_links = [
             f'<a class="chapter-nav previous" href="{html.escape(relative_url(section["file"], previous_file), quote=True)}">← আগের অংশ</a>'
         ]
@@ -361,7 +368,7 @@ def main() -> None:
         body = f"""
           <header class="chapter-header">
             <p class="eyebrow">অধ্যায় {index} / {len(sections) - 1}</p>
-            <h1 dir="auto">{rich_text_from_string(section["title"])}</h1>
+            <h1 dir="{title_direction}" lang="{title_language}">{title_markup}</h1>
           </header>
           <div class="chapter-body">{body_paragraphs}</div>
           <nav class="chapter-navigation" aria-label="অধ্যায় নেভিগেশন">{''.join(nav_links)}</nav>
@@ -414,8 +421,10 @@ def main() -> None:
     print(f"Navigation entries: {sum(1 for _ in walk_toc(toc))}")
 
 
-def rich_text_from_string(text: str) -> str:
+def rich_text_from_string(text: str, *, wrap_arabic: bool) -> str:
     escaped = html.escape(text, quote=False)
+    if not wrap_arabic:
+        return escaped
     return ARABIC_RUN_RE.sub(
         lambda match: f'<bdi lang="ar" dir="rtl">{match.group(0)}</bdi>',
         escaped,
